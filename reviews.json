@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-27T16:14:34.213041Z",
-  "total": 4483,
+  "updated_at": "2026-11-28T15:07:12.989389Z",
+  "total": 4484,
   "appstore": {
-    "average": 4.48776,
-    "count": 68351,
-    "current_version_average": 4.48776,
-    "current_version_count": 68351,
+    "average": 4.48768,
+    "count": 68354,
+    "current_version_average": 4.48768,
+    "current_version_count": 68354,
     "version": "1.4.2"
   },
   "reviews": [
@@ -7468,6 +7468,15 @@
       "title": "Tabii ile herşeyi izleyin",
       "body": "Tabii gerçekten çooook güzel denemelisiniz",
       "nickname": "Andvdurvsjdcfb",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-ed1a-519800000000",
+      "date": "2025-04-20T20:44:40",
+      "rating": 3,
+      "title": "Gelistirilebilir",
+      "body": "Uygulama başarili ama rakiplerinin gerisinde arayüzün gelistirilmesi lazim",
+      "nickname": "Emirhann00",
       "territory": "TUR"
     },
     {
@@ -23770,21 +23779,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-e74b00000000",
-      "date": "2024-11-05T12:10:17",
-      "rating": 1,
-      "title": "Sürekli hata",
-      "body": "Sürekli maç izlerken atıyor paranıza yazık indirmeyin",
-      "nickname": "kadiriir",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-e72800000000",
       "date": "2024-11-05T12:10:17",
       "rating": 1,
       "title": "Her zamanki gibi hata",
       "body": "Bir kere düzgün bir şey yapılsın şu memlekette gerçekten başından sonuna aldığınız para haram olsun .",
       "nickname": "KSLDJJDNXJF",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-e74b00000000",
+      "date": "2024-11-05T12:10:17",
+      "rating": 1,
+      "title": "Sürekli hata",
+      "body": "Sürekli maç izlerken atıyor paranıza yazık indirmeyin",
+      "nickname": "kadiriir",
       "territory": "TUR"
     },
     {
@@ -23887,15 +23896,6 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-d2e900000000",
-      "date": "2024-11-05T12:08:26",
-      "rating": 1,
-      "title": "Spor",
-      "body": "Şampiyonlar ligi maçlarını açmakta problem yaşıyorum",
-      "nickname": "Championcl",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-d2cd00000000",
       "date": "2024-11-05T12:08:26",
       "rating": 1,
@@ -23905,12 +23905,12 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-d0ee00000000",
-      "date": "2024-11-05T12:08:15",
+      "id": "00000063-7266-3902-c647-d2e900000000",
+      "date": "2024-11-05T12:08:26",
       "rating": 1,
-      "title": "A",
-      "body": "Para verdim üyelik aldım uygulama açılmıyor haram zıkkım olsun allah bin belanızı",
-      "nickname": "18483837",
+      "title": "Spor",
+      "body": "Şampiyonlar ligi maçlarını açmakta problem yaşıyorum",
+      "nickname": "Championcl",
       "territory": "TUR"
     },
     {
@@ -23920,6 +23920,15 @@
       "title": "Uygulama açılmıyor",
       "body": "Uygulama maç günlerinde çöküyor, para verip rezil olmak isteyen satın alsın",
       "nickname": "İmperial",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-d0ee00000000",
+      "date": "2024-11-05T12:08:15",
+      "rating": 1,
+      "title": "A",
+      "body": "Para verdim üyelik aldım uygulama açılmıyor haram zıkkım olsun allah bin belanızı",
+      "nickname": "18483837",
       "territory": "TUR"
     },
     {
