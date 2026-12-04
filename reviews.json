@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-03T06:21:42.234817Z",
-  "total": 4488,
+  "updated_at": "2026-12-04T14:23:02.588738Z",
+  "total": 4490,
   "appstore": {
-    "average": 4.48754,
-    "count": 68359,
-    "current_version_average": 4.48754,
-    "current_version_count": 68359,
+    "average": 4.48751,
+    "count": 68355,
+    "current_version_average": 4.48751,
+    "current_version_count": 68355,
     "version": "1.4.2"
   },
   "reviews": [
+    {
+      "id": "00000063-7266-3903-75f2-503e00000000",
+      "date": "2026-12-02T13:37:19",
+      "rating": 1,
+      "title": "Gassal bitti ise üyelik sonlandırma farz oldu.",
+      "body": "Güzel bir uygulama. Sadece gassal için üyeliğimi iptal etmiyordum. Gassal final yaptı ben kaçar.",
+      "nickname": "sölsdlödpğs",
+      "territory": "TUR"
+    },
     {
       "id": "00000063-7266-3903-75a5-37e600000000",
       "date": "2026-12-01T09:01:40",
@@ -23734,21 +23743,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-fb6a00000000",
-      "date": "2024-11-05T12:12:07",
-      "rating": 1,
-      "title": "çökme",
-      "body": "ne zaman maç izlemem istersem çöküyor hiç bir şekilde giriş yapamıyorum altyapı eksik anca bu kadar olur zaten",
-      "nickname": "+ lıyın",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-fb6e00000000",
       "date": "2024-11-05T12:12:07",
       "rating": 1,
       "title": "Abonelik aldım girmiyor",
       "body": "Abonelik aldım şampiyonlar ligi için ama girmiyor genelde sorun oluştu diyor boşuna para vermişim pişmanım",
       "nickname": "Mutlu4545",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-fb6a00000000",
+      "date": "2024-11-05T12:12:07",
+      "rating": 1,
+      "title": "çökme",
+      "body": "ne zaman maç izlemem istersem çöküyor hiç bir şekilde giriş yapamıyorum altyapı eksik anca bu kadar olur zaten",
+      "nickname": "+ lıyın",
       "territory": "TUR"
     },
     {
@@ -23806,21 +23815,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-e74b00000000",
-      "date": "2024-11-05T12:10:17",
-      "rating": 1,
-      "title": "Sürekli hata",
-      "body": "Sürekli maç izlerken atıyor paranıza yazık indirmeyin",
-      "nickname": "kadiriir",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-e72800000000",
       "date": "2024-11-05T12:10:17",
       "rating": 1,
       "title": "Her zamanki gibi hata",
       "body": "Bir kere düzgün bir şey yapılsın şu memlekette gerçekten başından sonuna aldığınız para haram olsun .",
       "nickname": "KSLDJJDNXJF",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-e74b00000000",
+      "date": "2024-11-05T12:10:17",
+      "rating": 1,
+      "title": "Sürekli hata",
+      "body": "Sürekli maç izlerken atıyor paranıza yazık indirmeyin",
+      "nickname": "kadiriir",
       "territory": "TUR"
     },
     {
@@ -34720,6 +34729,15 @@
       "title": "Reklam",
       "body": "Uygulama çok güzel amma haddinden fazla reklam var aynı reklam üstüste verilmesin sizlerden ricam daha koşa ve daha az reklam youtubeden farkınız olsun",
       "nickname": "gozde efe",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-6383-feef00000000",
+      "date": "2023-08-14T23:38:49",
+      "rating": 3,
+      "title": "🤦🏻‍♀️",
+      "body": "İçerikler çok güzel ona söylecek bir sözüm yok…tek şikayetçi olduğum konu dizinin orta yerinde bangır bangır bağıran didi reklam müziği😫 \nDiğer reklamlarda böyle bir sorun yok didi reklamı resmen kulaklarımı tırmalıyor…",
+      "nickname": "Milyondabin",
       "territory": "TUR"
     },
     {
