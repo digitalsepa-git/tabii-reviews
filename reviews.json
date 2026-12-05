@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T14:23:02.588738Z",
+  "updated_at": "2026-12-05T15:15:50.370728Z",
   "total": 4490,
   "appstore": {
-    "average": 4.48751,
-    "count": 68355,
-    "current_version_average": 4.48751,
-    "current_version_count": 68355,
+    "average": 4.48744,
+    "count": 68351,
+    "current_version_average": 4.48744,
+    "current_version_count": 68351,
     "version": "1.4.2"
   },
   "reviews": [
@@ -9820,21 +9820,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-e6af-a1fd00000000",
-      "date": "2025-03-24T13:52:34",
-      "rating": 1,
-      "title": "Kötü",
-      "body": "Kötü",
-      "nickname": "Kötüüüüp",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-e6af-a21200000000",
       "date": "2025-03-24T13:52:34",
       "rating": 1,
       "title": "Boykot",
       "body": "Boykot",
       "nickname": "Ydlasaa",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-e6af-a1fd00000000",
+      "date": "2025-03-24T13:52:34",
+      "rating": 1,
+      "title": "Kötü",
+      "body": "Kötü",
+      "nickname": "Kötüüüüp",
       "territory": "TUR"
     },
     {
