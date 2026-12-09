@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T17:43:43.601352Z",
-  "total": 4493,
+  "updated_at": "2026-12-09T20:01:38.322872Z",
+  "total": 4491,
   "appstore": {
-    "average": 4.48732,
-    "count": 68354,
-    "current_version_average": 4.48732,
-    "current_version_count": 68354,
+    "average": 4.48751,
+    "count": 68348,
+    "current_version_average": 4.48751,
+    "current_version_count": 68348,
     "version": "1.4.2"
   },
   "reviews": [
@@ -134,15 +134,6 @@
       "body": "The best ever",
       "nickname": "Alihas@00",
       "territory": "PAK"
-    },
-    {
-      "id": "00000063-7266-3903-72de-8fd600000000",
-      "date": "2026-11-20T03:09:30",
-      "rating": 1,
-      "title": "İçerikler iyi uygulama berbat!",
-      "body": "Özellikle iPad’de indirip izlemek istediğim şeyi izleyemiyorum ve durum çileye dönüşüyor. Ekranı her döndürdüğümde her şey sıfırdan başlıyor. İndirdiğim diziyi ileri geri sarmak gibi bir durum söz konusu değil. Yerli bir platforma destek vermek istiyoruz ama sorunlar bir türlü çözülmüyor..",
-      "nickname": "OrhanGunesh",
-      "territory": "TUR"
     },
     {
       "id": "00000063-7266-3903-72b1-e55200000000",
@@ -4381,15 +4372,6 @@
       "title": "Berbat",
       "body": "AppStore’un en kötü uygulaması",
       "nickname": "kdjdbkffmkfmrndbd",
-      "territory": "TUR"
-    },
-    {
-      "id": "00000063-7266-3903-2459-63b700000000",
-      "date": "2025-12-09T11:35:48",
-      "rating": 1,
-      "title": "Tv problemi",
-      "body": "Tvde izlerken telefondan izleyemiyorum 3 dakka içinde uygulamadan atıyor. Ayrıca sorunu kendim çözdüm meğerse tek cihazda açık olması gerekiyormuş telefondan uygulamayı silince tvde izin verdi ŞÜKÜRLER OLSUN. Yani telefonda uygulama açıksa tvde kapalı olmak zorunda yada hiç olmamalı ben hayatımda ilk defa böyle birşey gördüm aynı hesaptan hem tv hem telefon kullanamıyorsunuz",
-      "nickname": "ahmetgerez",
       "territory": "TUR"
     },
     {
@@ -23410,21 +23392,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-2bb700000000",
-      "date": "2024-11-05T12:16:33",
-      "rating": 1,
-      "title": "Bağlantı sorunu",
-      "body": "Bu kadar rezil bir uygulama görmedim. Maç saati yayın açılmıyor, vermiş olduğumuz paraya yazık günah!",
-      "nickname": "aalidagg",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-2bbb00000000",
       "date": "2024-11-05T12:16:33",
       "rating": 1,
       "title": "A",
       "body": "BEN BÖYLE Bİ REZALET Bİ UYGULAMA GÖRMEDİM PARAYI YATIRDIM MAÇLARI İZLEYEMİYORUM ŞAKA GİBİ",
       "nickname": "Tabinin dolandırıcı",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-2bb700000000",
+      "date": "2024-11-05T12:16:33",
+      "rating": 1,
+      "title": "Bağlantı sorunu",
+      "body": "Bu kadar rezil bir uygulama görmedim. Maç saati yayın açılmıyor, vermiş olduğumuz paraya yazık günah!",
+      "nickname": "aalidagg",
       "territory": "TUR"
     },
     {
@@ -23842,21 +23824,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-e72800000000",
-      "date": "2024-11-05T12:10:17",
-      "rating": 1,
-      "title": "Her zamanki gibi hata",
-      "body": "Bir kere düzgün bir şey yapılsın şu memlekette gerçekten başından sonuna aldığınız para haram olsun .",
-      "nickname": "KSLDJJDNXJF",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-e74b00000000",
       "date": "2024-11-05T12:10:17",
       "rating": 1,
       "title": "Sürekli hata",
       "body": "Sürekli maç izlerken atıyor paranıza yazık indirmeyin",
       "nickname": "kadiriir",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-e72800000000",
+      "date": "2024-11-05T12:10:17",
+      "rating": 1,
+      "title": "Her zamanki gibi hata",
+      "body": "Bir kere düzgün bir şey yapılsın şu memlekette gerçekten başından sonuna aldığınız para haram olsun .",
+      "nickname": "KSLDJJDNXJF",
       "territory": "TUR"
     },
     {
@@ -23977,21 +23959,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-d0ee00000000",
-      "date": "2024-11-05T12:08:15",
-      "rating": 1,
-      "title": "A",
-      "body": "Para verdim üyelik aldım uygulama açılmıyor haram zıkkım olsun allah bin belanızı",
-      "nickname": "18483837",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-d0e300000000",
       "date": "2024-11-05T12:08:15",
       "rating": 1,
       "title": "Uygulama açılmıyor",
       "body": "Uygulama maç günlerinde çöküyor, para verip rezil olmak isteyen satın alsın",
       "nickname": "İmperial",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-d0ee00000000",
+      "date": "2024-11-05T12:08:15",
+      "rating": 1,
+      "title": "A",
+      "body": "Para verdim üyelik aldım uygulama açılmıyor haram zıkkım olsun allah bin belanızı",
+      "nickname": "18483837",
       "territory": "TUR"
     },
     {
