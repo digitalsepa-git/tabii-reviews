@@ -1,14 +1,68 @@
 {
-  "updated_at": "2026-12-09T20:01:38.322872Z",
-  "total": 4491,
+  "updated_at": "2026-12-10T21:59:53.091870Z",
+  "total": 4495,
   "appstore": {
-    "average": 4.48751,
-    "count": 68348,
-    "current_version_average": 4.48751,
-    "current_version_count": 68348,
+    "average": 4.48718,
+    "count": 68352,
+    "current_version_average": 4.48718,
+    "current_version_count": 68352,
     "version": "1.4.2"
   },
   "reviews": [
+    {
+      "id": "00000063-7266-3903-77a2-904200000000",
+      "date": "2026-12-09T08:56:39",
+      "rating": 5,
+      "title": "Reklama girince siyah ekranda kalıyor",
+      "body": "Bu programı yapanlardan Allah razı olsun. Yaşasın ülkesi için bişeyler yapanlara ellerinize sağlık. Uygulama ses ve görüntü kalitesi muazzam….",
+      "nickname": "Ferhat yerli",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3903-7770-e96500000000",
+      "date": "2026-12-08T13:31:28",
+      "rating": 1,
+      "title": "İçerikler iyi uygulama berbat!",
+      "body": "Özellikle iPad’de indirip izlemek istediğim şeyi izleyemiyorum ve durum çileye dönüşüyor. Ekranı her döndürdüğümde her şey sıfırdan başlıyor. İndirdiğim diziyi ileri geri sarmak gibi bir durum söz konusu değil. Yerli bir platforma destek vermek istiyoruz ama sorunlar bir türlü çözülmüyor.. Destek hattı video istiyor maille gönderiyorum, mesaja cevap vermeyecekseniz konuyu kapatıyoruz diyorlar. Destek ekibi rezalet durumda.",
+      "nickname": "OrhanGunesh",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3903-776f-4ce900000000",
+      "date": "2026-12-08T12:53:44",
+      "rating": 1,
+      "title": "Aşırı donuyor",
+      "body": "Maçlar ve diziler donuyor özellikle maçlar sürekli donuyor uygulamayı kapatıp tekrar açmak zorunda kalıyoruz",
+      "nickname": "Fatihhh4",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3903-776f-21f300000000",
+      "date": "2026-12-08T12:49:53",
+      "rating": 1,
+      "title": "2 ekran",
+      "body": "Tv dışında izlediğim bi yer yok ama sürekli uygulamadan atıyor ve 3 dakka maç izleyemiyorum",
+      "nickname": "ahmetgerez",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3903-776e-1e7e00000000",
+      "date": "2026-12-08T12:26:43",
+      "rating": 1,
+      "title": "Absturz",
+      "body": "Ich hab bezahlt und kann nicht live gucken. App geht direkt aus. Anscheinend sehr überlastet",
+      "nickname": "Vaslan92",
+      "territory": "DEU"
+    },
+    {
+      "id": "00000063-7266-3903-776b-06a700000000",
+      "date": "2026-12-08T11:19:01",
+      "rating": 1,
+      "title": "Yayın Akışı",
+      "body": "Herzaman tutuluyor !!!!",
+      "nickname": "mo2910erd",
+      "territory": "DEU"
+    },
     {
       "id": "00000063-7266-3903-76e4-c2e400000000",
       "date": "2026-12-06T07:51:06",
@@ -3877,15 +3931,6 @@
       "title": "Çok kötü",
       "body": "Sürekli yayın kesiliyor 10 dakika kesintisiz izleyemiyorum. Tek kelime ile berbat.",
       "nickname": "OkannnE",
-      "territory": "TUR"
-    },
-    {
-      "id": "00000063-7266-3903-3002-fb9500000000",
-      "date": "2026-01-29T12:35:04",
-      "rating": 1,
-      "title": "Leş çöp",
-      "body": "İğrenç bir uygulama para veriyorsun ve maç izleyemiyorsun sürekli yayın hata veriyor yıldız  vermek zorunda olduğum için 1 yıldız verdim onu bile hak etmiyor",
-      "nickname": "rexcxr",
       "territory": "TUR"
     },
     {
@@ -7764,7 +7809,7 @@
       "rating": 2,
       "title": "Sürekli donuyor",
       "body": "Maç esnasında sürekli donma oluyor hata veriyor keyif kaçırıcı",
-      "nickname": "AS21346",
+      "nickname": "BahlavaYiyinMiEgam",
       "territory": "TUR"
     },
     {
@@ -23392,21 +23437,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-2bbb00000000",
-      "date": "2024-11-05T12:16:33",
-      "rating": 1,
-      "title": "A",
-      "body": "BEN BÖYLE Bİ REZALET Bİ UYGULAMA GÖRMEDİM PARAYI YATIRDIM MAÇLARI İZLEYEMİYORUM ŞAKA GİBİ",
-      "nickname": "Tabinin dolandırıcı",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-2bb700000000",
       "date": "2024-11-05T12:16:33",
       "rating": 1,
       "title": "Bağlantı sorunu",
       "body": "Bu kadar rezil bir uygulama görmedim. Maç saati yayın açılmıyor, vermiş olduğumuz paraya yazık günah!",
       "nickname": "aalidagg",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-2bbb00000000",
+      "date": "2024-11-05T12:16:33",
+      "rating": 1,
+      "title": "A",
+      "body": "BEN BÖYLE Bİ REZALET Bİ UYGULAMA GÖRMEDİM PARAYI YATIRDIM MAÇLARI İZLEYEMİYORUM ŞAKA GİBİ",
+      "nickname": "Tabinin dolandırıcı",
       "territory": "TUR"
     },
     {
@@ -23536,21 +23581,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-1d6000000000",
-      "date": "2024-11-05T12:15:15",
-      "rating": 1,
-      "title": "Donuyor",
-      "body": "Aylık para veriyoruz ama uygulama çalışmıyor bu nasıl bir rezillik gerçekten şaka gibi",
-      "nickname": "Nişw",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-1d7800000000",
       "date": "2024-11-05T12:15:15",
       "rating": 1,
       "title": "Uygulama açılmıyor",
       "body": "Maçların başladığı vakit uygulama nedense açılmıyor bir de her ay para öddüyoruz maç izleyememek için bu nasıl iştir",
       "nickname": "BabyVandal",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-1d6000000000",
+      "date": "2024-11-05T12:15:15",
+      "rating": 1,
+      "title": "Donuyor",
+      "body": "Aylık para veriyoruz ama uygulama çalışmıyor bu nasıl bir rezillik gerçekten şaka gibi",
+      "nickname": "Nişw",
       "territory": "TUR"
     },
     {
@@ -23752,21 +23797,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-fb6e00000000",
-      "date": "2024-11-05T12:12:07",
-      "rating": 1,
-      "title": "Abonelik aldım girmiyor",
-      "body": "Abonelik aldım şampiyonlar ligi için ama girmiyor genelde sorun oluştu diyor boşuna para vermişim pişmanım",
-      "nickname": "Mutlu4545",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-fb6a00000000",
       "date": "2024-11-05T12:12:07",
       "rating": 1,
       "title": "çökme",
       "body": "ne zaman maç izlemem istersem çöküyor hiç bir şekilde giriş yapamıyorum altyapı eksik anca bu kadar olur zaten",
       "nickname": "+ lıyın",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-fb6e00000000",
+      "date": "2024-11-05T12:12:07",
+      "rating": 1,
+      "title": "Abonelik aldım girmiyor",
+      "body": "Abonelik aldım şampiyonlar ligi için ama girmiyor genelde sorun oluştu diyor boşuna para vermişim pişmanım",
+      "nickname": "Mutlu4545",
       "territory": "TUR"
     },
     {
@@ -23824,21 +23869,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-e74b00000000",
-      "date": "2024-11-05T12:10:17",
-      "rating": 1,
-      "title": "Sürekli hata",
-      "body": "Sürekli maç izlerken atıyor paranıza yazık indirmeyin",
-      "nickname": "kadiriir",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-e72800000000",
       "date": "2024-11-05T12:10:17",
       "rating": 1,
       "title": "Her zamanki gibi hata",
       "body": "Bir kere düzgün bir şey yapılsın şu memlekette gerçekten başından sonuna aldığınız para haram olsun .",
       "nickname": "KSLDJJDNXJF",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-e74b00000000",
+      "date": "2024-11-05T12:10:17",
+      "rating": 1,
+      "title": "Sürekli hata",
+      "body": "Sürekli maç izlerken atıyor paranıza yazık indirmeyin",
+      "nickname": "kadiriir",
       "territory": "TUR"
     },
     {
@@ -36214,15 +36259,6 @@
       "title": "Yatay modu desteklemeli",
       "body": "Ben İPad’den izliyorum. Tableti yan tutarken uygulamayı açınca uygulama düz oluyor. Yatay mod gelirse uygulama çok daha güzel olur. Teşekkürler.",
       "nickname": "gokdenizkls0",
-      "territory": "TUR"
-    },
-    {
-      "id": "00000063-7266-3902-5882-032600000000",
-      "date": "2023-06-26T08:54:43",
-      "rating": 5,
-      "title": "Reklama girince siyah ekranda kalıyor",
-      "body": "Öncelikle mükemmel fikir yerli olduğu için aşırı çok mutlu oldum yapanların ellerine sağlık.\n\n2 ayrı tv’de denedim ikisinde de aynı sorun var. Reklama girdiğinde siyah ekranda kalıyor birkaç defa çıkıp girmek gerekiyor REKLAM KONUSUNA ACİL GÜNCELLEME YADA NASIL ÇÖZÜM OLACAKSA LÜTFEN EL ATIN :)",
-      "nickname": "Ferhat yerli",
       "territory": "TUR"
     },
     {
