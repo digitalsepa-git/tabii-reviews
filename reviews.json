@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-12T21:38:53.687718Z",
-  "total": 4498,
+  "updated_at": "2026-12-13T20:57:47.660238Z",
+  "total": 4499,
   "appstore": {
-    "average": 4.48712,
-    "count": 68351,
-    "current_version_average": 4.48712,
-    "current_version_count": 68351,
+    "average": 4.48716,
+    "count": 68354,
+    "current_version_average": 4.48716,
+    "current_version_count": 68354,
     "version": "1.4.2"
   },
   "reviews": [
+    {
+      "id": "00000063-7266-3903-7848-9afa00000000",
+      "date": "2026-12-12T01:33:20",
+      "rating": 4,
+      "title": "Böyle temiz uygulamalara çok ihtiyacımız var",
+      "body": "İçeriklerini ailece izleyebiliyoruz bu çok kıymetli ancak bir çok yabancı içeriği orijinal dilinde Türkçe altyazılı olarak vermeleri bence en büyük eksi yanı Türkçe dublaj meselesi bence acil halledilmeli",
+      "nickname": "ayşe7373737",
+      "territory": "TUR"
+    },
     {
       "id": "00000063-7266-3903-77ef-3fab00000000",
       "date": "2026-12-10T13:55:54",
@@ -17290,15 +17299,6 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-d2b7-a52600000000",
-      "date": "2024-12-30T14:25:59",
-      "rating": 5,
-      "title": "Gassal",
-      "body": "Gassal dizisi gibi kısa 40dk lik diziler çok iyi oluyor. Bel altı olmadan, küfürsüz şekilde çok güzel güldürdünüz. Bir günde 6 bölüm izledim, zaman müsait olsaydı tek günde izlerdim. Tüm iş yorgunluğumu aldı. Başarılarınızın devamını dilerim.",
-      "nickname": "Nurullah Yılmaz",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-d2b6-479a00000000",
       "date": "2024-12-30T13:52:24",
       "rating": 1,
@@ -23464,21 +23464,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-2bb700000000",
-      "date": "2024-11-05T12:16:33",
-      "rating": 1,
-      "title": "Bağlantı sorunu",
-      "body": "Bu kadar rezil bir uygulama görmedim. Maç saati yayın açılmıyor, vermiş olduğumuz paraya yazık günah!",
-      "nickname": "aalidagg",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-2bbb00000000",
       "date": "2024-11-05T12:16:33",
       "rating": 1,
       "title": "A",
       "body": "BEN BÖYLE Bİ REZALET Bİ UYGULAMA GÖRMEDİM PARAYI YATIRDIM MAÇLARI İZLEYEMİYORUM ŞAKA GİBİ",
       "nickname": "Tabinin dolandırıcı",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-2bb700000000",
+      "date": "2024-11-05T12:16:33",
+      "rating": 1,
+      "title": "Bağlantı sorunu",
+      "body": "Bu kadar rezil bir uygulama görmedim. Maç saati yayın açılmıyor, vermiş olduğumuz paraya yazık günah!",
+      "nickname": "aalidagg",
       "territory": "TUR"
     },
     {
@@ -23896,21 +23896,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-e72800000000",
-      "date": "2024-11-05T12:10:17",
-      "rating": 1,
-      "title": "Her zamanki gibi hata",
-      "body": "Bir kere düzgün bir şey yapılsın şu memlekette gerçekten başından sonuna aldığınız para haram olsun .",
-      "nickname": "KSLDJJDNXJF",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-e74b00000000",
       "date": "2024-11-05T12:10:17",
       "rating": 1,
       "title": "Sürekli hata",
       "body": "Sürekli maç izlerken atıyor paranıza yazık indirmeyin",
       "nickname": "kadiriir",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-e72800000000",
+      "date": "2024-11-05T12:10:17",
+      "rating": 1,
+      "title": "Her zamanki gibi hata",
+      "body": "Bir kere düzgün bir şey yapılsın şu memlekette gerçekten başından sonuna aldığınız para haram olsun .",
+      "nickname": "KSLDJJDNXJF",
       "territory": "TUR"
     },
     {
@@ -24013,21 +24013,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-d2cd00000000",
-      "date": "2024-11-05T12:08:26",
-      "rating": 1,
-      "title": "Rezillik ötesiiiii!!!",
-      "body": "Her maç zamanı yayın gidiyor bilgisayardan giriş yapılmıyor telefondan çıkış yapınca tekrar girerken hata veriyor ama her ay zamanı gelince ödemesini aksatmadan alıyor zerre hakkım helal değil yazıklar olsun.",
-      "nickname": "Abdulkerim şalış",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-d2e900000000",
       "date": "2024-11-05T12:08:26",
       "rating": 1,
       "title": "Spor",
       "body": "Şampiyonlar ligi maçlarını açmakta problem yaşıyorum",
       "nickname": "Championcl",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-d2cd00000000",
+      "date": "2024-11-05T12:08:26",
+      "rating": 1,
+      "title": "Rezillik ötesiiiii!!!",
+      "body": "Her maç zamanı yayın gidiyor bilgisayardan giriş yapılmıyor telefondan çıkış yapınca tekrar girerken hata veriyor ama her ay zamanı gelince ödemesini aksatmadan alıyor zerre hakkım helal değil yazıklar olsun.",
+      "nickname": "Abdulkerim şalış",
       "territory": "TUR"
     },
     {
@@ -27475,6 +27475,15 @@
       "title": "Sorunlu",
       "body": "Bu kadar dandik bi uygulama görmedim. Sürekli takılıp duruyor premıum üyelik almama rağmen maç izleyemiyorum. Rezalet resmen",
       "nickname": "Anqerdd",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-bb72-631600000000",
+      "date": "2024-09-17T10:56:53",
+      "rating": 3,
+      "title": "Beş para etmez",
+      "body": "Yav arkadaş bir şeyi yapıyorsanız adam gibi yapın para almasını biliyorsunuz. Bir maç izleyelim dedik 3 dakikada bir donuyor çıkıp tekrar giriyoruz ne denir bu paraya gelince her şey tam hizmete gelince bir şey yok alt yapın yoksa alma kardeşim yapma bu işi",
+      "nickname": "İşldkdmd",
       "territory": "TUR"
     },
     {
