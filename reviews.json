@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-20T11:42:03.329971Z",
-  "total": 4505,
+  "updated_at": "2026-12-21T14:23:17.599506Z",
+  "total": 4506,
   "appstore": {
-    "average": 4.48702,
-    "count": 68355,
-    "current_version_average": 4.48702,
-    "current_version_count": 68355,
+    "average": 4.48698,
+    "count": 68359,
+    "current_version_average": 4.48698,
+    "current_version_count": 68359,
     "version": "1.4.2"
   },
   "reviews": [
+    {
+      "id": "00000063-7266-3903-7a00-0f6800000000",
+      "date": "2026-12-19T01:13:41",
+      "rating": 1,
+      "title": "Ne ücretsiz ne de ücretli",
+      "body": "Yurt dışına ücretli olması anlaşılabilinir fakat abone de olamıyoruz, paketler çıkmıyor",
+      "nickname": "Arkuy_",
+      "territory": "POL"
+    },
     {
       "id": "00000063-7266-3903-79e2-0dd200000000",
       "date": "2026-12-18T12:42:55",
@@ -9955,21 +9964,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-e6af-a21200000000",
-      "date": "2025-03-24T13:52:34",
-      "rating": 1,
-      "title": "Boykot",
-      "body": "Boykot",
-      "nickname": "Ydlasaa",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-e6af-a1fd00000000",
       "date": "2025-03-24T13:52:34",
       "rating": 1,
       "title": "Kötü",
       "body": "Kötü",
       "nickname": "Kötüüüüp",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-e6af-a21200000000",
+      "date": "2025-03-24T13:52:34",
+      "rating": 1,
+      "title": "Boykot",
+      "body": "Boykot",
+      "nickname": "Ydlasaa",
       "territory": "TUR"
     },
     {
@@ -13137,7 +13146,7 @@
       "rating": 4,
       "title": "Çok az film çeşidi var",
       "body": "Daha fazla film gelebilir",
-      "nickname": "Tüketici Hakem Heyeti34",
+      "nickname": "53lahanasarmasi",
       "territory": "TUR"
     },
     {
@@ -16422,7 +16431,7 @@
       "rating": 5,
       "title": "Daha iyi olucak",
       "body": "Beğendim güzel bir uygulama ama tabii ki eksikleri var daha da iyi olacak buna inanıyorum dizileri iyi arşivi daha da genişleyecek diye düşünüyorum desteklemek gerekiyor yeni diziler yeni filmler destek olursa devam eder diye düşünüyorum şahsen neden malum bir dijital platform var biliyorsunuz ismini yazmıyorum onun gibi olmasın ki tabii ki de olurben destek için üye oldum hiçbir çıkarım yok ama iki pencere koymuşlar üyelik penceresi bir çocuk penceresi bir tane de normal tencere bunu üçe dörde çıkartabilirler diye düşünüyorum Türkiye gerek Avrupa herkesi bu uygulamayı yüklemeyi tavsiye ederim destek çok önemli ama dediğim gibi çok çok daha iyi olacağına inanıyorum",
-      "nickname": "HH-WebEx",
+      "nickname": "HH-Familie",
       "territory": "DEU"
     },
     {
@@ -22821,7 +22830,7 @@
       "rating": 1,
       "title": "Üye iptali ve para iadesi istiyorum!",
       "body": "Real Madrid’in maçlarını izlemek için aldım fakat her maç günü yoğun trafikten dolayı uygulama patlıyor ve maç izleyemiyoruz mağduruz parayı iadesi istiyorum üyelik iptali yapacağım parayı iadesi yapılmazsa hakkınızda dava açacağım",
-      "nickname": "Tunakilicccc",
+      "nickname": "Tunaaa7",
       "territory": "TUR"
     },
     {
@@ -23518,21 +23527,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-2bbb00000000",
-      "date": "2024-11-05T12:16:33",
-      "rating": 1,
-      "title": "A",
-      "body": "BEN BÖYLE Bİ REZALET Bİ UYGULAMA GÖRMEDİM PARAYI YATIRDIM MAÇLARI İZLEYEMİYORUM ŞAKA GİBİ",
-      "nickname": "Tabinin dolandırıcı",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-2bb700000000",
       "date": "2024-11-05T12:16:33",
       "rating": 1,
       "title": "Bağlantı sorunu",
       "body": "Bu kadar rezil bir uygulama görmedim. Maç saati yayın açılmıyor, vermiş olduğumuz paraya yazık günah!",
       "nickname": "aalidagg",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-2bbb00000000",
+      "date": "2024-11-05T12:16:33",
+      "rating": 1,
+      "title": "A",
+      "body": "BEN BÖYLE Bİ REZALET Bİ UYGULAMA GÖRMEDİM PARAYI YATIRDIM MAÇLARI İZLEYEMİYORUM ŞAKA GİBİ",
+      "nickname": "Tabinin dolandırıcı",
       "territory": "TUR"
     },
     {
@@ -24067,21 +24076,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-d2e900000000",
-      "date": "2024-11-05T12:08:26",
-      "rating": 1,
-      "title": "Spor",
-      "body": "Şampiyonlar ligi maçlarını açmakta problem yaşıyorum",
-      "nickname": "Championcl",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-d2cd00000000",
       "date": "2024-11-05T12:08:26",
       "rating": 1,
       "title": "Rezillik ötesiiiii!!!",
       "body": "Her maç zamanı yayın gidiyor bilgisayardan giriş yapılmıyor telefondan çıkış yapınca tekrar girerken hata veriyor ama her ay zamanı gelince ödemesini aksatmadan alıyor zerre hakkım helal değil yazıklar olsun.",
       "nickname": "Abdulkerim şalış",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-d2e900000000",
+      "date": "2024-11-05T12:08:26",
+      "rating": 1,
+      "title": "Spor",
+      "body": "Şampiyonlar ligi maçlarını açmakta problem yaşıyorum",
+      "nickname": "Championcl",
       "territory": "TUR"
     },
     {
