@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:19:34.176930Z",
+  "updated_at": "2026-12-25T13:08:29.400250Z",
   "total": 4508,
   "appstore": {
     "average": 4.48691,
@@ -9,6 +9,15 @@
     "version": "1.4.3"
   },
   "reviews": [
+    {
+      "id": "00000063-7266-3903-7b15-8a7300000000",
+      "date": "2026-12-23T09:53:30",
+      "rating": 5,
+      "title": "5 yıldız az",
+      "body": "İyi varsın tabii",
+      "nickname": "Gülniç",
+      "territory": "TUR"
+    },
     {
       "id": "00000063-7266-3903-7a9b-70ae00000000",
       "date": "2026-12-21T10:38:29",
@@ -9973,21 +9982,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-e6af-a1fd00000000",
-      "date": "2025-03-24T13:52:34",
-      "rating": 1,
-      "title": "Kötü",
-      "body": "Kötü",
-      "nickname": "Kötüüüüp",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-e6af-a21200000000",
       "date": "2025-03-24T13:52:34",
       "rating": 1,
       "title": "Boykot",
       "body": "Boykot",
       "nickname": "Ydlasaa",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-e6af-a1fd00000000",
+      "date": "2025-03-24T13:52:34",
+      "rating": 1,
+      "title": "Kötü",
+      "body": "Kötü",
+      "nickname": "Kötüüüüp",
       "territory": "TUR"
     },
     {
@@ -17191,15 +17200,6 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-d2d6-bac400000000",
-      "date": "2024-12-31T04:19:32",
-      "rating": 5,
-      "title": "Başarılar",
-      "body": "Tabii sen böyle gidersen dağıtırsın ortalığı kaliteli ve düzgün çıplaklık üzerinden değil kalite üzerinden bravo ailecek izleye bileceğiniz tek platform",
-      "nickname": "aademmm",
-      "territory": "GBR"
-    },
-    {
       "id": "00000063-7266-3902-d2d5-a7b500000000",
       "date": "2024-12-31T03:55:06",
       "rating": 1,
@@ -20454,7 +20454,7 @@
       "rating": 2,
       "title": "Reklamlar aşırı fazla, sürekli yeniden oturum açma zorunluluğu",
       "body": "Yazılım aşırı tutarsız, daha yeni reklam izlemişken az bi ileri sardırınca tekrar 25 saniye reklam giriyor. Üstelik aynı anda iki farklı reklam oynamaya çalışıyor. Devamlı oturum kapanıyor ve yeniden giris yapmak gerekiyor. Ayrıca Tabii TRTye bagli degil mi? Vergiler yetmiyor mu ki bu kadar reklama maruz birakiyorsunuz?",
-      "nickname": "En buyuk Beşiktaş",
+      "nickname": "Yunus Emre Dağdeviren",
       "territory": "TUR"
     },
     {
@@ -23545,21 +23545,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-2bbb00000000",
-      "date": "2024-11-05T12:16:33",
-      "rating": 1,
-      "title": "A",
-      "body": "BEN BÖYLE Bİ REZALET Bİ UYGULAMA GÖRMEDİM PARAYI YATIRDIM MAÇLARI İZLEYEMİYORUM ŞAKA GİBİ",
-      "nickname": "Tabinin dolandırıcı",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-2bb700000000",
       "date": "2024-11-05T12:16:33",
       "rating": 1,
       "title": "Bağlantı sorunu",
       "body": "Bu kadar rezil bir uygulama görmedim. Maç saati yayın açılmıyor, vermiş olduğumuz paraya yazık günah!",
       "nickname": "aalidagg",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-2bbb00000000",
+      "date": "2024-11-05T12:16:33",
+      "rating": 1,
+      "title": "A",
+      "body": "BEN BÖYLE Bİ REZALET Bİ UYGULAMA GÖRMEDİM PARAYI YATIRDIM MAÇLARI İZLEYEMİYORUM ŞAKA GİBİ",
+      "nickname": "Tabinin dolandırıcı",
       "territory": "TUR"
     },
     {
@@ -23905,21 +23905,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-fb6e00000000",
-      "date": "2024-11-05T12:12:07",
-      "rating": 1,
-      "title": "Abonelik aldım girmiyor",
-      "body": "Abonelik aldım şampiyonlar ligi için ama girmiyor genelde sorun oluştu diyor boşuna para vermişim pişmanım",
-      "nickname": "Mutlu4545",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-fb6a00000000",
       "date": "2024-11-05T12:12:07",
       "rating": 1,
       "title": "çökme",
       "body": "ne zaman maç izlemem istersem çöküyor hiç bir şekilde giriş yapamıyorum altyapı eksik anca bu kadar olur zaten",
       "nickname": "+ lıyın",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-fb6e00000000",
+      "date": "2024-11-05T12:12:07",
+      "rating": 1,
+      "title": "Abonelik aldım girmiyor",
+      "body": "Abonelik aldım şampiyonlar ligi için ama girmiyor genelde sorun oluştu diyor boşuna para vermişim pişmanım",
+      "nickname": "Mutlu4545",
       "territory": "TUR"
     },
     {
@@ -24094,21 +24094,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-d2cd00000000",
-      "date": "2024-11-05T12:08:26",
-      "rating": 1,
-      "title": "Rezillik ötesiiiii!!!",
-      "body": "Her maç zamanı yayın gidiyor bilgisayardan giriş yapılmıyor telefondan çıkış yapınca tekrar girerken hata veriyor ama her ay zamanı gelince ödemesini aksatmadan alıyor zerre hakkım helal değil yazıklar olsun.",
-      "nickname": "Abdulkerim şalış",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-d2e900000000",
       "date": "2024-11-05T12:08:26",
       "rating": 1,
       "title": "Spor",
       "body": "Şampiyonlar ligi maçlarını açmakta problem yaşıyorum",
       "nickname": "Championcl",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-d2cd00000000",
+      "date": "2024-11-05T12:08:26",
+      "rating": 1,
+      "title": "Rezillik ötesiiiii!!!",
+      "body": "Her maç zamanı yayın gidiyor bilgisayardan giriş yapılmıyor telefondan çıkış yapınca tekrar girerken hata veriyor ama her ay zamanı gelince ödemesini aksatmadan alıyor zerre hakkım helal değil yazıklar olsun.",
+      "nickname": "Abdulkerim şalış",
       "territory": "TUR"
     },
     {
