@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T13:44:31.886799Z",
-  "total": 4516,
+  "updated_at": "2026-12-31T13:56:59.463017Z",
+  "total": 4513,
   "appstore": {
-    "average": 4.48672,
-    "count": 68370,
-    "current_version_average": 4.48672,
-    "current_version_count": 68370,
+    "average": 4.48665,
+    "count": 68373,
+    "current_version_average": 4.48665,
+    "current_version_count": 68373,
     "version": "1.4.3"
   },
   "reviews": [
@@ -5986,15 +5986,6 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3903-0620-25b300000000",
-      "date": "2025-08-07T09:16:58",
-      "rating": 5,
-      "title": "Güzel bir uygulama",
-      "body": "Çok güzel bir uygulama severek izliyoruz emeği geçen herkese Allah razı olsun",
-      "nickname": "Yunus emre çapan",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3903-061c-14d400000000",
       "date": "2025-08-07T08:01:22",
       "rating": 1,
@@ -10054,21 +10045,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-e6af-a1fd00000000",
-      "date": "2025-03-24T13:52:34",
-      "rating": 1,
-      "title": "Kötü",
-      "body": "Kötü",
-      "nickname": "Kötüüüüp",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-e6af-a21200000000",
       "date": "2025-03-24T13:52:34",
       "rating": 1,
       "title": "Boykot",
       "body": "Boykot",
       "nickname": "Ydlasaa",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-e6af-a1fd00000000",
+      "date": "2025-03-24T13:52:34",
+      "rating": 1,
+      "title": "Kötü",
+      "body": "Kötü",
+      "nickname": "Kötüüüüp",
       "territory": "TUR"
     },
     {
@@ -20701,15 +20692,6 @@
       "territory": "FIN"
     },
     {
-      "id": "00000063-7266-3902-ce38-fdb800000000",
-      "date": "2024-12-10T21:10:23",
-      "rating": 1,
-      "title": "iOS 12",
-      "body": "iPhone 5 kullanıyorum ve uygulama yüklenmiyor",
-      "nickname": "fhugulhttygfggjjg",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-ce29-e5dc00000000",
       "date": "2024-12-10T14:13:10",
       "rating": 1,
@@ -23761,21 +23743,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-1d7800000000",
-      "date": "2024-11-05T12:15:15",
-      "rating": 1,
-      "title": "Uygulama açılmıyor",
-      "body": "Maçların başladığı vakit uygulama nedense açılmıyor bir de her ay para öddüyoruz maç izleyememek için bu nasıl iştir",
-      "nickname": "BabyVandal",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-1d6000000000",
       "date": "2024-11-05T12:15:15",
       "rating": 1,
       "title": "Donuyor",
       "body": "Aylık para veriyoruz ama uygulama çalışmıyor bu nasıl bir rezillik gerçekten şaka gibi",
       "nickname": "Nişw",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-1d7800000000",
+      "date": "2024-11-05T12:15:15",
+      "rating": 1,
+      "title": "Uygulama açılmıyor",
+      "body": "Maçların başladığı vakit uygulama nedense açılmıyor bir de her ay para öddüyoruz maç izleyememek için bu nasıl iştir",
+      "nickname": "BabyVandal",
       "territory": "TUR"
     },
     {
@@ -23941,21 +23923,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-001300000000",
-      "date": "2024-11-05T12:12:32",
-      "rating": 1,
-      "title": "REZİLLER",
-      "body": "Ne telefondan ne bişgisyardan ne de tv den giriş yapamıyorum hata 400 kodu veriyor.",
-      "nickname": "chevfb1907₺",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-003600000000",
       "date": "2024-11-05T12:12:32",
       "rating": 1,
       "title": "Çöktü. Rezalet",
       "body": "Real madrid- milan maçı var diye uygulama çöktü inanılır gibi değil resmen rezalet. Aboneliği iptal edecem exxen daha iyi",
       "nickname": "Babapro.31",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-001300000000",
+      "date": "2024-11-05T12:12:32",
+      "rating": 1,
+      "title": "REZİLLER",
+      "body": "Ne telefondan ne bişgisyardan ne de tv den giriş yapamıyorum hata 400 kodu veriyor.",
+      "nickname": "chevfb1907₺",
       "territory": "TUR"
     },
     {
@@ -24166,21 +24148,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-d2e900000000",
-      "date": "2024-11-05T12:08:26",
-      "rating": 1,
-      "title": "Spor",
-      "body": "Şampiyonlar ligi maçlarını açmakta problem yaşıyorum",
-      "nickname": "Championcl",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-d2cd00000000",
       "date": "2024-11-05T12:08:26",
       "rating": 1,
       "title": "Rezillik ötesiiiii!!!",
       "body": "Her maç zamanı yayın gidiyor bilgisayardan giriş yapılmıyor telefondan çıkış yapınca tekrar girerken hata veriyor ama her ay zamanı gelince ödemesini aksatmadan alıyor zerre hakkım helal değil yazıklar olsun.",
       "nickname": "Abdulkerim şalış",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-d2e900000000",
+      "date": "2024-11-05T12:08:26",
+      "rating": 1,
+      "title": "Spor",
+      "body": "Şampiyonlar ligi maçlarını açmakta problem yaşıyorum",
+      "nickname": "Championcl",
       "territory": "TUR"
     },
     {
@@ -25351,15 +25333,6 @@
       "title": "Rezalet",
       "body": "Yapıcagınız uygulamanın allah belasını versin uygulama açılmıyor ya",
       "nickname": "Alibs07",
-      "territory": "TUR"
-    },
-    {
-      "id": "00000063-7266-3902-c38a-789a00000000",
-      "date": "2024-10-24T12:26:02",
-      "rating": 1,
-      "title": "Para verdik uygulama açılmıyor",
-      "body": "Para verdik uygulama açılmıyor yapacağınız uygulamaya ……",
-      "nickname": "Tlgvrdrl",
       "territory": "TUR"
     },
     {
@@ -29616,7 +29589,7 @@
       "rating": 1,
       "title": "rezillik",
       "body": "Geceleri çalışan birisi olduğumdan molamda Avusturya - Türkiye maçının ilk yarısını izlemek istemiştim ama uygulama sürekli kendi kafasına göre hesabımdan çıkış yaptı, yeni hesap oluşturdum ona girmedi ilk yarı sayenizde bana zehir oldu. Puanım 1.",
-      "nickname": "ripeMORhan",
+      "nickname": "emirhanpercem0",
       "territory": "TUR"
     },
     {
