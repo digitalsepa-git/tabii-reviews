@@ -1,14 +1,23 @@
 {
-  "updated_at": "2027-01-01T14:35:19.009297Z",
-  "total": 4513,
+  "updated_at": "2027-01-02T13:06:03.767515Z",
+  "total": 4514,
   "appstore": {
-    "average": 4.48665,
+    "average": 4.48668,
     "count": 68373,
-    "current_version_average": 4.48665,
+    "current_version_average": 4.48668,
     "current_version_count": 68373,
     "version": "1.4.3"
   },
   "reviews": [
+    {
+      "id": "00000063-7266-3903-7d23-c54f00000000",
+      "date": "2026-12-31T16:37:52",
+      "rating": 3,
+      "title": "Dublaj",
+      "body": "Ya zaten yabancı yapım film sayısı az, bari yayınladığınız yabancı filmlerin dublajlarını yükleseydiniz. Lisanssız kaçak sitelerde bile dublajı olan filmleri altyazısız dublajsız yüklemişsiniz. Sadece yerli tv dizilerini mi izleyelim. Ha güzel yapım yok mu var ama yabancı filmlerin de dublajını ekleyin bi zahmet.\nUygulama yöneticilerinin dikkatine…!",
+      "nickname": "Genel İzleyici Kitlesi",
+      "territory": "TUR"
+    },
     {
       "id": "00000063-7266-3903-7c44-e4fc00000000",
       "date": "2026-12-28T08:36:47",
@@ -23743,21 +23752,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c648-1d6000000000",
-      "date": "2024-11-05T12:15:15",
-      "rating": 1,
-      "title": "Donuyor",
-      "body": "Aylık para veriyoruz ama uygulama çalışmıyor bu nasıl bir rezillik gerçekten şaka gibi",
-      "nickname": "Nişw",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c648-1d7800000000",
       "date": "2024-11-05T12:15:15",
       "rating": 1,
       "title": "Uygulama açılmıyor",
       "body": "Maçların başladığı vakit uygulama nedense açılmıyor bir de her ay para öddüyoruz maç izleyememek için bu nasıl iştir",
       "nickname": "BabyVandal",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c648-1d6000000000",
+      "date": "2024-11-05T12:15:15",
+      "rating": 1,
+      "title": "Donuyor",
+      "body": "Aylık para veriyoruz ama uygulama çalışmıyor bu nasıl bir rezillik gerçekten şaka gibi",
+      "nickname": "Nişw",
       "territory": "TUR"
     },
     {
@@ -23959,21 +23968,21 @@
       "territory": "TUR"
     },
     {
-      "id": "00000063-7266-3902-c647-fb6a00000000",
-      "date": "2024-11-05T12:12:07",
-      "rating": 1,
-      "title": "çökme",
-      "body": "ne zaman maç izlemem istersem çöküyor hiç bir şekilde giriş yapamıyorum altyapı eksik anca bu kadar olur zaten",
-      "nickname": "+ lıyın",
-      "territory": "TUR"
-    },
-    {
       "id": "00000063-7266-3902-c647-fb6e00000000",
       "date": "2024-11-05T12:12:07",
       "rating": 1,
       "title": "Abonelik aldım girmiyor",
       "body": "Abonelik aldım şampiyonlar ligi için ama girmiyor genelde sorun oluştu diyor boşuna para vermişim pişmanım",
       "nickname": "Mutlu4545",
+      "territory": "TUR"
+    },
+    {
+      "id": "00000063-7266-3902-c647-fb6a00000000",
+      "date": "2024-11-05T12:12:07",
+      "rating": 1,
+      "title": "çökme",
+      "body": "ne zaman maç izlemem istersem çöküyor hiç bir şekilde giriş yapamıyorum altyapı eksik anca bu kadar olur zaten",
+      "nickname": "+ lıyın",
       "territory": "TUR"
     },
     {
